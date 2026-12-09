@@ -1,0 +1,198 @@
+{
+  "common": {
+    "product_name": "SantaNote",
+    "launch_app": "Apri Console Slitta"
+  },
+  "marketing": {
+    "nav": {
+      "features": "Funzioni Officina",
+      "tech": "Tecnologia Slitta",
+      "demo": "Demo dal Vivo",
+      "pricing": "Piani Elfi"
+    },
+    "hero": {
+      "badge": "Novità: SantaNote 2026",
+      "title": "SantaNote: Scrivi la Lista. {unified}",
+      "unified": "Controlla Due Volte.",
+      "subtitle": "Il centro di comando del Polo Nord che unisce dossier in Markdown, ricerca gerarchica e replica ibrida SQLite/Cloud SQL.",
+      "get_started": "Unisciti all'Officina",
+      "watch_demo": "Prova la Demo"
+    },
+    "mockup": {
+      "search": "Cerca dossier bambini... (Ctrl + K)",
+      "synced": "Sincronizzati: 2.048.125 dossier"
+    },
+    "features": {
+      "title": "Progettato per la {speed} della Vigilia",
+      "speed": "Velocità Slitta",
+      "subtitle": "SantaNote riunisce schede comportamentali, sincronizzazione offline e alberi regionali in un unico spazio.",
+      "markdown": {
+        "title": "Markdown in Tempo Reale",
+        "desc": "Registra buone azioni, dettagli dei camini e liste dei desideri con anteprima immediata e diagrammi Mermaid."
+      },
+      "search": {
+        "title": "Ricerca Gerarchica",
+        "desc": "Esplora Settore -> Distretto -> Famiglia -> Bambino in millisecondi prima del decollo."
+      },
+      "sync": {
+        "title": "SQLite Slitta & Cloud SQL",
+        "desc": "Supporto offline-first con SQLite. Le modifiche vengono salvate in volo e sincronizzate con Cloud SQL all'atterraggio."
+      },
+      "tagging": {
+        "title": "Tag Verdetto & Biscotti",
+        "desc": "Classifica i dossier con Buono, Cattivo, In Prova e Biscotti Verificati."
+      }
+    },
+    "demo": {
+      "title": "Vedi la Lista in {action}",
+      "action": "Azione",
+      "subtitle": "Prova subito l'editor dei dossier del Polo Nord qui sotto.",
+      "tabs": {
+        "guide": "Guida Officina",
+        "spec": "Specifica Sync",
+        "notes": "Note 2026"
+      },
+      "editor": "Editor Dossier",
+      "autosave": "SALVATAGGIO AUTO ON",
+      "render": "Anteprima dal Vivo",
+      "compiled": "CONTROLLATO (1ms)"
+    },
+    "tech": {
+      "badge": "Stack Polo Nord",
+      "title": "Backend Solido, {instant_client}",
+      "instant_client": "Client Istantaneo",
+      "subtitle": "SantaNote è progettato per zero latenza nella notte di Natale.",
+      "desc": "SQLite locale nella cabina della slitta, Vite per il client e PostgreSQL su Cloud SQL come archivio centrale.",
+      "sqlite": {
+        "title": "Cache Locale SQLite",
+        "desc": "Database integrato per operazioni sotto il millisecondo sopra l'Artico."
+      },
+      "cloudsql": {
+        "title": "Registro Cloud SQL",
+        "desc": "Database PostgreSQL centrale per tutti i rapporti degli Elfi."
+      },
+      "vite": {
+        "title": "Console Vite & ESM",
+        "desc": "Build istantanee per gli ingegneri di Babbo Natale."
+      }
+    },
+    "pricing": {
+      "title": "{pricing} Trasparenti",
+      "pricing": "Piani Elfi",
+      "subtitle": "Scegli il piano adatto a ogni squadra dell'officina.",
+      "tiers": {
+        "standard": "Elfo Esploratore",
+        "professional": "Capo Elfo",
+        "enterprise": "Comando Babbo Natale"
+      },
+      "period": "/ elfo / stagione",
+      "standard_desc": "Perfetto per gli Elfi stagionali sul campo.",
+      "professional_desc": "Ideale per i responsabili di settore e le revisioni.",
+      "enterprise_desc": "Conformità completa del Polo Nord, SSO e log di verifica.",
+      "features": {
+        "docs_100": "Fino a 100 dossier familiari",
+        "sqlite_local": "Modalità Slitta SQLite",
+        "standard_search": "Ricerca di Settore",
+        "cloud_sync": "Sync Cloud Automatico",
+        "tag_audits": "Audit dei Tag Verdetto",
+        "unlimited_docs": "Dossier illimitati",
+        "sync_both": "Sync SQLite & Cloud SQL",
+        "sub_ms_search": "Ricerca FTS sub-millisecondo",
+        "offline_queue": "Coda offline in volo",
+        "shared_tagging": "Tag Condivisi",
+        "everything_pro": "Tutto in Capo Elfo",
+        "dedicated_cluster": "Cluster Cloud SQL Dedicato",
+        "sso": "SSO Polo Nord (SAML / OIDC)",
+        "compliance": "Log Controllo Doppio",
+        "support": "Supporto 24/7 il 24 Dicembre"
+      },
+      "waitlist": "Unisciti alla Lista",
+      "get_pro": "Scegli Capo Elfo",
+      "contact_sales": "Chiama Bernard",
+      "popular": "Più Popolare"
+    },
+    "waitlist": {
+      "title": "Accesso Anticipato a {product}",
+      "subtitle": "Unisciti al team tecnico del Polo Nord per SantaNote 2026.",
+      "placeholder": "Inserisci la tua email @northpole.org",
+      "button": "Iscriviti",
+      "success_title": "Sei nella Lista dei Buoni! 🎄",
+      "success_desc": "Il Capo Elfo Bernard ha riservato il tuo badge dell'officina.",
+      "error_email": "Inserisci un indirizzo email valido.",
+      "presets": {
+        "guide": "# Benvenuto in SantaNote 🎄\n\nIl registro Buoni-o-Cattivi offline-first del Polo Nord.\n\n- [x] Verifica camini EMEA\n- [ ] Approva i biscotti di Barnaby",
+        "spec": "# Specifica Sync Slitta\n\n`[Slitta (SQLite)] <---> [Cloud SQL (PostgreSQL)]`",
+        "notes": "# Note di Rilascio 2026\n\n*Suggerimento: prova a cercare `HOHOHO` nella console!*"
+      }
+    },
+    "footer": {
+      "desc": "Dossier di Babbo Natale sincronizzati con SQLite locale.",
+      "product": "Officina",
+      "resources": "Pergamene",
+      "company": "Polo Nord",
+      "architecture": "Architettura Slitta",
+      "github": "Repo Officina",
+      "documentation": "Manuale Elfi",
+      "about": "IT di Babbo Natale",
+      "blog": "Telemetria Renne",
+      "careers": "Elfi Stagionali",
+      "rights": "&copy; 2026 North Pole Workshop Inc. Tutti i diritti riservati.",
+      "built_with": "Realizzato con Outfit & Inter. Spinto da Renne & Vanilla JS."
+    }
+  },
+  "app": {
+    "title": "SantaNote - Scrivi la Lista. Controlla Due Volte.",
+    "sidebar": {
+      "new_doc": "Nuovo Dossier",
+      "search": "Cerca nel Sistema",
+      "documents": "REGISTRO BUONI O CATTIVI",
+      "no_docs": "Nessun dossier"
+    },
+    "header": {
+      "add_sub_doc": "Aggiungi Sotto-dossier",
+      "edit_mode": "Modifica",
+      "delete": "Elimina",
+      "edit_mode_active": "Esci da Modifica"
+    },
+    "empty": {
+      "title": "Benvenuto in SantaNote",
+      "subtitle": "Scrivi la lista, controlla due volte. Seleziona un dossier dalla barra laterale o creane uno nuovo.",
+      "button": "Crea Primo Dossier"
+    },
+    "reader": {
+      "updated": "Aggiornato",
+      "author": "Di {author}"
+    },
+    "editor": {
+      "title": "Modifica Dossier",
+      "new_title": "Nuovo Dossier",
+      "doc_title": "Titolo Dossier",
+      "title_placeholder": "Inserisci il titolo del dossier...",
+      "parent_doc": "Settore / Famiglia Genitore",
+      "parent_none": "Nessuno (Livello Principale)",
+      "tags": "Tag Verdetto",
+      "tag_placeholder": "Nuovo tag...",
+      "add_tag": "Aggiungi Tag",
+      "content_label": "Note Comportamento (Markdown)",
+      "markdown_hint": "Supporta titoli (#), liste (- [ ]) e diagrammi Mermaid",
+      "import_file": "Importa File",
+      "content_placeholder": "Scrivi osservazioni in Markdown...",
+      "cancel": "Annulla",
+      "save": "Salva Dossier",
+      "autosave_saving": "Controllo due volte...",
+      "autosave_saved": "Salvato nel Registro",
+      "autosave_error": "Errore salvataggio"
+    },
+    "search": {
+      "title": "Cerca nel Registro Polo Nord",
+      "placeholder": "Cerca nomi, azioni o 'HOHOHO'...",
+      "type_to_search": "Digita per cercare dossier e procedure...",
+      "no_results": "Nessun dossier trovato",
+      "found_results": "{count} dossier trovati"
+    },
+    "common": {
+      "doc_not_found": "Dossier non trovato.",
+      "no_docs_yet": "Nessun dossier"
+    }
+  }
+}

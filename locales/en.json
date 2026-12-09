@@ -1,0 +1,201 @@
+{
+  "common": {
+    "product_name": "SantaNote",
+    "launch_app": "Open Sleigh Console"
+  },
+  "marketing": {
+    "nav": {
+      "features": "Workshop Features",
+      "tech": "Sleigh Tech",
+      "demo": "Live List Demo",
+      "pricing": "Elf Tiers"
+    },
+    "hero": {
+      "badge": "Introducing SantaNote 2026",
+      "title": "SantaNote: Making a List. {unified}",
+      "unified": "Checking It Twice.",
+      "subtitle": "The North Pole command center that unifies real-time Markdown child dossiers, hierarchical sector search, and hybrid SQLite Sleigh-Mode/Cloud SQL replication.",
+      "get_started": "Join Workshop",
+      "watch_demo": "Try List Demo"
+    },
+    "mockup": {
+      "search": "Search child dossiers... (Ctrl + K)",
+      "synced": "Synced: 2,048,125 dossiers"
+    },
+    "features": {
+      "title": "Engineered for {speed} on Christmas Eve",
+      "speed": "Sleigh Speed",
+      "subtitle": "SantaNote brings child behavior dossiers, real-time offline sync, and regional sector trees together in one North Pole workspace.",
+      "markdown": {
+        "title": "Real-time Dossier Markdown",
+        "desc": "Log good deeds, chimney specs, and gift checklists in Markdown with instant rendering, Mermaid routing diagrams, and festive dark mode."
+      },
+      "search": {
+        "title": "Hierarchical Sector Search",
+        "desc": "Instantly query Sector -> District -> Household -> Child trees at millisecond latency before reindeer takeoff."
+      },
+      "sync": {
+        "title": "Sleigh-Mode SQLite & Cloud SQL",
+        "desc": "Offline-first support with SQLite. Edits save locally mid-flight and sync asynchronously to North Pole Cloud SQL on landing."
+      },
+      "tagging": {
+        "title": "Verdict & Cookie Tagging",
+        "desc": "Classify dossiers with Nice, Naughty, On Probation, Coal-Eligible, and Cookies Verified tags."
+      }
+    },
+    "demo": {
+      "title": "See the List in {action}",
+      "action": "Action",
+      "subtitle": "Experience the lightning-fast North Pole dossier workspace below. Try editing a child's behavior log.",
+      "tabs": {
+        "guide": "Workshop Guide",
+        "spec": "Sleigh Sync Spec",
+        "notes": "2026 Patch Notes"
+      },
+      "editor": "Dossier Editor",
+      "autosave": "AUTO-SAVE ON",
+      "render": "Live Verdict Preview",
+      "compiled": "CHECKED TWICE (1ms)"
+    },
+    "tech": {
+      "badge": "North Pole Stack",
+      "title": "Robust Workshop Backend, {instant_client}",
+      "instant_client": "Instant Sleigh Client",
+      "subtitle": "SantaNote is engineered for zero-latency Christmas Eve operations and resilient global replication.",
+      "desc": "Our stack pairs embedded SQLite in the sleigh cockpit for sub-millisecond reads, Vite for instant client rendering, and PostgreSQL on Cloud SQL as the North Pole source of truth.",
+      "sqlite": {
+        "title": "SQLite Sleigh Cache",
+        "desc": "Embedded relational storage keeping child verdicts available even at 30,000 feet over the Arctic."
+      },
+      "cloudsql": {
+        "title": "Cloud SQL Master Ledger",
+        "desc": "Centralized PostgreSQL store synchronizing every Elf field report across all hemispheres."
+      },
+      "vite": {
+        "title": "Vite & ESM Console",
+        "desc": "Modern frontend tooling delivering instant hot reloads for workshop engineers."
+      }
+    },
+    "pricing": {
+      "title": "Transparent {pricing}",
+      "pricing": "Elf Tiers",
+      "subtitle": "Equip every workshop division from Apprentice Toymakers to Sleigh Command.",
+      "tiers": {
+        "standard": "Field Scout",
+        "professional": "Head Elf",
+        "enterprise": "Santa Command"
+      },
+      "period": "/ elf / season",
+      "standard_desc": "Perfect for seasonal Elves logging neighborhood good deeds.",
+      "professional_desc": "Built for regional sector leads coordinating toy production and probation reviews.",
+      "enterprise_desc": "Full North Pole compliance, SSO, Cloud SQL clusters, and Checked-Twice auditing.",
+      "features": {
+        "docs_100": "Up to 100 household dossiers",
+        "sqlite_local": "SQLite Sleigh-Mode Workspace",
+        "standard_search": "Standard Sector Search",
+        "cloud_sync": "Automated Cloud Sync",
+        "tag_audits": "Verdict Tag Audits",
+        "unlimited_docs": "Unlimited child dossiers",
+        "sync_both": "SQLite & Cloud SQL sync",
+        "sub_ms_search": "Sub-millisecond FTS Search",
+        "offline_queue": "Mid-flight offline queueing",
+        "shared_tagging": "Shared Verdict Tagging",
+        "everything_pro": "Everything in Head Elf",
+        "dedicated_cluster": "Dedicated Cloud SQL Cluster",
+        "sso": "North Pole SSO (SAML / OIDC)",
+        "compliance": "Checked-Twice Audit Logs",
+        "support": "24/7 Dec 24 Priority Support"
+      },
+      "waitlist": "Join Elf Roster",
+      "get_pro": "Equip Head Elf",
+      "contact_sales": "Page Bernard",
+      "popular": "Most Popular"
+    },
+    "waitlist": {
+      "title": "Get Early Access to {product}",
+      "subtitle": "Join the North Pole engineering roster for SantaNote 2026 updates and workshop deployment scripts.",
+      "placeholder": "Enter your @northpole.org email",
+      "button": "Join Roster",
+      "success_title": "You are on the Nice List! 🎄",
+      "success_desc": "Thank you for enlisting! Head Elf Bernard has reserved your workshop badge and will send onboarding scrolls shortly.",
+      "error_email": "Please enter a valid email address.",
+      "presets": {
+        "guide": "# Welcome to SantaNote 🎄\n\nSantaNote is the offline-first Naughty-or-Nice registry built for Santa's Workshop — making a list and checking it twice.\n\n## Core Pillars\n- **Sleigh Speed**: Instant search with local SQLite.\n- **Dossier Native**: Real-time Markdown verdicts & checklists.\n- **Sleigh-Mode Sync**: Cloud SQL replication & offline recovery.\n\n## Today's Workshop Tasks\n- [x] Verify EMEA chimney clearances\n- [ ] Review Barnaby's Holiday Pardon cookies\n- [ ] Configure PostgreSQL Cloud SQL replication\n\nTry editing this dossier and watch the live verdict update!",
+        "spec": "# Sleigh-Mode Architecture Spec\n\nSantaNote implements a hybrid cockpit-to-workshop replication topology.\n\n```\n[Sleigh Cockpit (SQLite)] <---> [North Pole Gateway] <---> [Cloud SQL (PostgreSQL)]\n```\n\n## High Availability Configuration\n1. **Local Writes**: Committed synchronously to local SQLite.\n2. **Arctic Offline Mode**: Transactions queued safely during polar flight.\n3. **Checked-Twice Conflict Resolution**: Last-Write-Wins (LWW) with Santa override.\n\n### Dossier Sync Schema\n```javascript\ninterface ChildDossier {\n  id: string;\n  updated_at: number;\n  verdict: 'Nice' | 'Naughty' | 'On Probation';\n  cookies_verified: boolean;\n}\n```",
+        "notes": "# SantaNote 2026 Release Notes\n\nReady for Christmas Eve flight!\n\n## What's New?\n* **Instant Sector Hierarchy**: Navigate Sector -> District -> Household -> Child in under 5ms.\n* **Holiday Pardon Seal**: Automatic review banner when extra cookies are verified.\n* **Verdict Color Coding**: Instant visual distinction for Nice, Naughty, and Probation tags.\n\n*Try searching `HOHOHO` inside the main console!*"
+      }
+    },
+    "footer": {
+      "desc": "Unifying Santa's Naughty-or-Nice dossiers with local SQLite Sleigh-Mode sync.",
+      "product": "Workshop",
+      "resources": "Scrolls",
+      "company": "North Pole",
+      "architecture": "Sleigh Architecture",
+      "github": "Workshop Repo",
+      "documentation": "Elf Handbook",
+      "about": "About Santa's IT",
+      "blog": "Reindeer Telemetry",
+      "careers": "Seasonal Elves",
+      "rights": "&copy; 2026 North Pole Workshop Inc. All rights reserved.",
+      "built_with": "Built with Outfit & Inter. Powered by Reindeer & Vanilla JS."
+    }
+  },
+  "app": {
+    "title": "SantaNote - Making a List. Checking It Twice.",
+    "sidebar": {
+      "new_doc": "New Dossier",
+      "search": "Search System",
+      "documents": "NAUGHTY OR NICE LEDGER",
+      "no_docs": "No dossiers yet",
+      "user_role": "Chief Toy Officer"
+    },
+    "header": {
+      "add_sub_doc": "Add Sub-dossier",
+      "edit_mode": "Edit Mode",
+      "delete": "Delete",
+      "edit_mode_active": "Exit Edit"
+    },
+    "empty": {
+      "title": "Welcome to SantaNote",
+      "subtitle": "Making a List. Checking It Twice. Select a child dossier or workshop SOP from the sidebar, or create a new entry.",
+      "button": "Create First Dossier"
+    },
+    "reader": {
+      "updated": "Updated",
+      "author": "By {author}"
+    },
+    "editor": {
+      "title": "Edit Dossier",
+      "new_title": "New Dossier",
+      "doc_title": "Dossier Title",
+      "title_placeholder": "e.g., Timmy Jenkins (Age 8) — Nice List Dossier",
+      "parent_doc": "Parent Sector / Household",
+      "parent_none": "None (Top-Level Sector)",
+      "tags": "Verdict & Logistics Tags",
+      "tag_placeholder": "New tag name...",
+      "add_tag": "Add Tag",
+      "content_label": "Behavior Log & Gift Notes (Markdown)",
+      "markdown_hint": "Supports headings (#), checklists (- [ ]), Mermaid diagrams, & tables",
+      "import_file": "Import Scroll",
+      "content_placeholder": "Write behavior observations, wishlists, or chimney notes in Markdown...",
+      "cancel": "Cancel",
+      "save": "Save Dossier",
+      "autosave_saving": "Checking twice...",
+      "autosave_saved": "Saved to Ledger",
+      "autosave_error": "Auto-save error",
+      "title_required": "Dossier title required"
+    },
+    "search": {
+      "title": "Search North Pole Registry",
+      "placeholder": "Search child names, deeds, or try 'HOHOHO'...",
+      "type_to_search": "Type to search child dossiers and workshop SOPs...",
+      "no_results": "No dossiers found for \"{query}\"",
+      "found_results": "Found {count} dossiers"
+    },
+    "common": {
+      "confirm_delete": "Are you sure you want to remove this dossier from the ledger?",
+      "doc_not_found": "Dossier not found.",
+      "no_docs_yet": "No dossiers yet"
+    }
+  }
+}

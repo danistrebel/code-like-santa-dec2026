@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="marketing.hero.title">SantaNote: Making a List. Checking It Twice.</title>
+  <meta name="description" content="SantaNote is the North Pole command center that unifies child behavior dossiers, hierarchical sector search, and hybrid SQLite Sleigh-Mode/Cloud SQL replication.">
+  
+  <!-- Tailwind is not requested, using custom vanilla styling in src/marketing.css -->
+  <link rel="stylesheet" href="/src/marketing.css">
+</head>
+<body>
+
+  <!-- Glassmorphic Header -->
+  <header class="navbar glass">
+    <div class="container navbar-container">
+      <div class="header-left-group" style="display: flex; align-items: center; gap: 1.5rem;">
+        <a href="#" class="logo">
+          <div class="logo-icon">
+            <!-- Premium Brain/Network Logo Icon -->
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 11v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H10V7h1c.55 0 1-.45 1-1V4.07c3.48.47 6.27 3.2 6.83 6.65l-1.93 1.93.9 3.88z"/>
+            </svg>
+          </div>
+          <span data-i18n="common.product_name">SantaNote</span>
+        </a>
+
+        <!-- Language Selector -->
+        <div class="lang-selector-wrap">
+          <select id="lang-selector" class="lang-select" aria-label="Select Language">
+            <option value="en">EN</option>
+            <option value="de">DE</option>
+            <option value="it">IT</option>
+            <option value="es">ES</option>
+          </select>
+        </div>
+      </div>
+      
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#features" class="nav-link" data-i18n="marketing.nav.features">Features</a></li>
+          <li><a href="#tech" class="nav-link" data-i18n="marketing.nav.tech">Tech</a></li>
+          <li><a href="#demo" class="nav-link" data-i18n="marketing.nav.demo">Live Demo</a></li>
+          <li><a href="#pricing" class="nav-link" data-i18n="marketing.nav.pricing">Pricing</a></li>
+          <li>
+            <a href="/app.html" class="btn btn-primary" data-i18n="common.launch_app">Launch App</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content animate-on-scroll visible">
+        <span class="badge" data-i18n="marketing.hero.badge">Introducing SantaNote 2026</span>
+        <h1 class="hero-title" data-i18n="marketing.hero.title">SantaNote: Making a List. <span class="gradient-text">Checking It Twice.</span></h1>
+        <p class="hero-subtitle" data-i18n="marketing.hero.subtitle">
+          The North Pole command center that unifies real-time Markdown child dossiers, hierarchical sector search, and hybrid SQLite Sleigh-Mode/Cloud SQL replication.
+        </p>
+        <div class="hero-actions">
+          <a href="#waitlist" class="btn btn-primary" data-i18n="marketing.hero.get_started">Get Started</a>
+          <a href="#demo" class="btn btn-secondary" data-i18n="marketing.hero.watch_demo">Watch Demo</a>
+        </div>
+      </div>
+      
+      <!-- Interactive Mockup Panel -->
+      <div class="hero-mockup animate-on-scroll visible">
+        <div class="mockup-window glass">
+          <div class="mockup-header">
+            <div class="mockup-controls">
+              <span class="mockup-dot red"></span>
+              <span class="mockup-dot yellow"></span>
+              <span class="mockup-dot green"></span>
+            </div>
+            <div class="mockup-tab">
+              <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+              <span>emea_master_ledger.md</span>
+            </div>
+            <div style="width: 48px;"></div>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-sidebar">
+              <div class="mockup-sidebar-item active">
+                <span>🎄 emea_master_ledger</span>
+              </div>
+              <div class="mockup-sidebar-item">
+                <span>🏠 42_holly_lane</span>
+              </div>
+              <div class="mockup-sidebar-item">
+                <span>🎁 timmy_jenkins</span>
+              </div>
+              <div class="mockup-sidebar-item">
+                <span>🍪 barnaby_probation</span>
+              </div>
+            </div>
+            <div class="mockup-main">
+              <div class="mockup-search-bar">
+                <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                <span data-i18n="marketing.mockup.search">Search files... (Ctrl + K)</span>
+              </div>
+              <div class="mockup-doc">
+                <span class="mockup-doc-title"># EMEA Naughty or Nice Ledger</span>
+                <div class="mockup-line w-80"></div>
+                <div class="mockup-line w-90"></div>
+                <div class="mockup-line w-70"></div>
+                <div class="mockup-line w-50" style="margin-top: 1rem;"></div>
+                <div class="mockup-line w-80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mockup-floating-pill glass">
+          <span class="pulse"></span>
+          <span data-i18n="marketing.mockup.synced">Synced: 2,048,125 dossiers</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features animate-on-scroll">
+    <div class="container">
+      <div class="section-title-wrap">
+        <h2 class="section-title" data-i18n="marketing.features.title">Engineered for <span class="gradient-text">Speed</span> & Collaboration</h2>
+        <p class="section-subtitle" data-i18n="marketing.features.subtitle">SantaNote brings child behavior dossiers, real-time offline sync, and regional sector trees together in one North Pole workspace.</p>
+      </div>
+      
+      <div class="features-grid">
+        <!-- Feature 1: Real-time Markdown -->
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <!-- Document/Markdown Icon -->
+            <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+          </div>
+          <h3 class="feature-title" data-i18n="marketing.features.markdown.title">Real-time Markdown</h3>
+          <p class="feature-desc" data-i18n="marketing.features.markdown.desc">Write documentation in standard Markdown. Watch it compile instantly with syntax styling, checklist integration, and dark mode optimizations.</p>
+        </div>
+        
+        <!-- Feature 2: Hierarchical Search -->
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <!-- Search/Tree Icon -->
+            <svg viewBox="0 0 24 24"><path d="M4 10.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5zM4 4.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5zM4 16.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5zM20 5H8v2h12V5zm-12 7h12v-2H8v2zm0 7h12v-2H8v2z"/></svg>
+          </div>
+          <h3 class="feature-title" data-i18n="marketing.features.search.title">Hierarchical Search</h3>
+          <p class="feature-desc" data-i18n="marketing.features.search.desc">Instantly query document bodies or titles with nested index indexing. Navigate complex folder trees at millisecond latency.</p>
+        </div>
+        
+        <!-- Feature 3: Hybrid DB Sync -->
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <!-- Database Sync Icon -->
+            <svg viewBox="0 0 24 24"><path d="M19 12h-2v3h-3v2h5v-5zM7 9h3V7H5v5h2V9zm14-6H3c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H3V5h18v14z"/></svg>
+          </div>
+          <h3 class="feature-title" data-i18n="marketing.features.sync.title">Hybrid SQLite & Cloud SQL</h3>
+          <p class="feature-desc" data-i18n="marketing.features.sync.desc">Offline-first support with SQLite. Your updates are saved locally and synced asynchronously with Cloud SQL when connection restores.</p>
+        </div>
+        
+        <!-- Feature 4: Tagging -->
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <!-- Tags Icon -->
+            <svg viewBox="0 0 24 24"><path d="M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.42l9 9c.36.36.86.58 1.41.58.55 0 1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41 0-.55-.23-1.06-.59-1.42zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z"/></svg>
+          </div>
+          <h3 class="feature-title" data-i18n="marketing.features.tagging.title">Multi-user Tagging</h3>
+          <p class="feature-desc" data-i18n="marketing.features.tagging.desc">Categorize documents with rich, nested metadata. Filter entire folders or organizations instantly by tags or keywords.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Live Demo Section -->
+  <section id="demo" class="demo-section animate-on-scroll">
+    <div class="container">
+      <div class="section-title-wrap">
+        <h2 class="section-title" data-i18n="marketing.demo.title">See It in <span class="gradient-text">Action</span></h2>
+        <p class="section-subtitle" data-i18n="marketing.demo.subtitle">Experience the lightning-fast, distraction-free markdown editing workspace below. Feel free to type your own markdown.</p>
+      </div>
+
+      <!-- Tab Buttons for loading Markdown presets -->
+      <div class="demo-tabs">
+        <button class="demo-tab-btn active" data-preset="guide" data-i18n="marketing.demo.tabs.guide">Welcome Guide</button>
+        <button class="demo-tab-btn" data-preset="spec" data-i18n="marketing.demo.tabs.spec">Technical Spec</button>
+        <button class="demo-tab-btn" data-preset="notes" data-i18n="marketing.demo.tabs.notes">Release Notes</button>
+      </div>
+
+      <!-- Editor Panel & Live Preview -->
+      <div class="demo-workspace glass">
+        <!-- Editor Panel -->
+        <div class="demo-panel">
+          <div class="demo-panel-header">
+            <span class="demo-panel-title">
+              <svg viewBox="0 0 24 24"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+              <span data-i18n="marketing.demo.editor">Markdown Editor</span>
+            </span>
+            <span style="font-size: 0.75rem; color: var(--text-dark);" data-i18n="marketing.demo.autosave">AUTO-SAVE ON</span>
+          </div>
+          <div class="demo-editor-wrap">
+            <textarea id="demo-editor" class="demo-textarea" spellcheck="false"></textarea>
+          </div>
+        </div>
+
+        <!-- Live Preview Panel -->
+        <div class="demo-panel" style="border-left: 1px solid var(--border-color);">
+          <div class="demo-panel-header">
+            <span class="demo-panel-title">
+              <svg viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+              <span data-i18n="marketing.demo.render">Live Render Output</span>
+            </span>
+            <span style="font-size: 0.75rem; color: #10b981; font-weight: 600;" data-i18n="marketing.demo.compiled">COMPILED (1ms)</span>
+          </div>
+          <div id="demo-preview" class="demo-preview-pane">
+            <!-- Compiled HTML injects here -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Infrastructure Section -->
+  <section id="tech" class="tech animate-on-scroll">
+    <div class="container tech-grid">
+      <div class="tech-content">
+        <span class="badge" data-i18n="marketing.tech.badge">Modern Stack</span>
+        <h2 class="section-title" data-i18n="marketing.tech.title">Robust Backend, <span class="gradient-text-alt">Instant Client</span></h2>
+        <p class="section-subtitle" data-i18n="marketing.tech.subtitle">
+          SantaNote is engineered for zero-latency Christmas Eve operations and resilient global replication.
+        </p>
+        <p style="color: var(--text-muted);" data-i18n="marketing.tech.desc">
+          Our stack leverages SQLite's embedded engine locally for zero-latency operations, Vite for blazingly fast hot reloading and rendering on the client side, and PostgreSQL (via Cloud SQL) as the central transaction authority.
+        </p>
+      </div>
+
+      <div class="tech-illustration">
+        <!-- Tech Stack 1: SQLite -->
+        <div class="tech-stack-card">
+          <div class="tech-logo-wrapper">
+            <svg viewBox="0 0 24 24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z"/></svg>
+          </div>
+          <div class="tech-stack-info">
+            <h4 data-i18n="marketing.tech.sqlite.title">SQLite Local Cache</h4>
+            <p data-i18n="marketing.tech.sqlite.desc">Embedded relational database executing operations with sub-millisecond execution times.</p>
+          </div>
+        </div>
+
+        <!-- Tech Stack 2: PostgreSQL / Cloud SQL -->
+        <div class="tech-stack-card">
+          <div class="tech-logo-wrapper">
+            <svg viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM19 18H6c-2.21 0-4-1.79-4-4 0-2.05 1.53-3.76 3.56-3.97l1.07-.11.5-.95C8.08 7.14 9.94 6 12 6c2.62 0 4.88 1.86 5.39 4.43l.3 1.5 1.53.11c1.56.1 2.78 1.41 2.78 2.96 0 1.65-1.35 3-3 3z"/></svg>
+          </div>
+          <div class="tech-stack-info">
+            <h4 data-i18n="marketing.tech.cloudsql.title">Cloud SQL Replication</h4>
+            <p data-i18n="marketing.tech.cloudsql.desc">Enterprise cloud database acting as the primary store for secure document replication and recovery.</p>
+          </div>
+        </div>
+
+        <!-- Tech Stack 3: Client Engine -->
+        <div class="tech-stack-card">
+          <div class="tech-logo-wrapper">
+            <svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2zm0 3.99L19.53 19H4.47L12 5.99z"/></svg>
+          </div>
+          <div class="tech-stack-info">
+            <h4 data-i18n="marketing.tech.vite.title">Vite & ESM Client</h4>
+            <p data-i18n="marketing.tech.vite.desc">Modern frontend builder for lightning fast dev builds and tree-shaken static production bundles.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="pricing animate-on-scroll">
+    <div class="container">
+      <div class="section-title-wrap">
+        <h2 class="section-title" data-i18n="marketing.pricing.title">Transparent <span class="gradient-text">Pricing</span></h2>
+        <p class="section-subtitle" data-i18n="marketing.pricing.subtitle">Find the tier that fits your engineering team's size and compliance goals.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Standard Tier -->
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <span class="pricing-tier" data-i18n="marketing.pricing.tiers.standard">Standard</span>
+            <div class="pricing-price-wrap">
+              <span class="pricing-price">$0</span>
+              <span class="pricing-period" data-i18n="marketing.pricing.period">/ user / mo</span>
+            </div>
+            <p class="pricing-desc" data-i18n="marketing.pricing.standard_desc">Perfect for individual developers and small open-source core teams.</p>
+          </div>
+          <ul class="pricing-features-list">
+            <li class="pricing-feature">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="marketing.pricing.features.docs_100">Up to 100 documents</span>
+            </li>
+            <li class="pricing-feature">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="marketing.pricing.features.sqlite_local">SQLite Local Workspace</span>
+            </li>
+            <li class="pricing-feature">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="marketing.pricing.features.standard_search">Standard Hierarchical Search</span>
+            </li>
+            <li class="pricing-feature disabled">
+              <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+              <span data-i18n="marketing.pricing.features.cloud_sync">Automated Cloud Sync</span>
+            </li>
+            <li class="pricing-feature disabled">
+              <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+              <span data-i18n="marketing.pricing.features.tag_audits">Organisational Tag Audits</span>
+            </li>
+          </ul>
+          <a href="#waitlist" class="btn btn-secondary" style="margin-top: 1rem;" data-i18n="marketing.pricing.waitlist">Join Waitlist</a>
+        </div>
+
+        <!-- Professional Tier (Featured) -->
+        <div class="pricing-card premium">
+          <span class="pricing-popular-badge" data-i18n="marketing.pricing.popular">Most Popular</span>
+          <div class="pricing-card-header">
+            <span class="pricing-tier" data-i18n="marketing.pricing.tiers.professional">Professional</span>
+            <div class="pricing-price-wrap">
+              <span class="pricing-price">$9</span>
+              <span class="pricing-period" data-i18n="marketing.pricing.period">/ user / mo</span>
+            </div>
+            <p class="pricing-desc" data-i18n="marketing.pricing.professional_desc">The ultimate workspace for expanding teams needing collaborative sync.</p>
+          </div>
+          <ul class="pricing-features-list">
+            <li class="pricing-feature">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="marketing.pricing.features.unlimited_docs">Unlimited documents</span>
+            </li>
+            <li class="pricing-feature">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="marketing.pricing.features.sync_both">SQLite & Cloud SQL sync</span>
+            </li>
+            <li class="pricing-feature">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="marketing.pricing.features.sub_ms_search">Sub-millisecond Search</span>
+            </li>
+            <li class="pricing-feature">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="marketing.pricing.features.offline_queue">Offline edits queueing</span>
+            </li>
+            <li class="pricing-feature">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="marketing.pricing.features.shared_tagging">Shared Multi-user Tagging</span>
+            </li>
+          </ul>
+          <a href="#waitlist" class="btn btn-primary" style="margin-top: 1rem;" data-i18n="marketing.pricing.get_pro">Get Professional</a>
+        </div>
+
+        <!-- Enterprise Tier -->
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <span class="pricing-tier" data-i18n="marketing.pricing.tiers.enterprise">Enterprise</span>
+            <div class="pricing-price-wrap">
+              <span class="pricing-price" data-i18n="marketing.pricing.tiers.enterprise">Custom</span>
+              <span class="pricing-period"></span>
+            </div>
+            <p class="pricing-desc" data-i18n="marketing.pricing.enterprise_desc">Built for enterprise-wide scale, auditing, SSO, and private Cloud SQL instances.</p>
+          </div>
+          <ul class="pricing-features-list">
+            <li class="pricing-feature">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="marketing.pricing.features.everything_pro">Everything in Professional</span>
+            </li>
+            <li class="pricing-feature">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="marketing.pricing.features.dedicated_cluster">Dedicated Cloud SQL Cluster</span>
+            </li>
+            <li class="pricing-feature">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="marketing.pricing.features.sso">SSO (SAML / OIDC)</span>
+            </li>
+            <li class="pricing-feature">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="marketing.pricing.features.compliance">Compliance Auditing Logs</span>
+            </li>
+            <li class="pricing-feature">
+              <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              <span data-i18n="marketing.pricing.features.support">24/7 Priority Support SLAs</span>
+            </li>
+          </ul>
+          <a href="#waitlist" class="btn btn-secondary" style="margin-top: 1rem;" data-i18n="marketing.pricing.contact_sales">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Waitlist Section -->
+  <section id="waitlist" class="waitlist-section animate-on-scroll">
+    <div class="container">
+      <div class="waitlist-card">
+        <div class="waitlist-glow"></div>
+        <canvas id="confetti-canvas"></canvas>
+        
+        <!-- Waitlist Onboarding Content -->
+        <div class="waitlist-card-content">
+          <h3 data-i18n="marketing.waitlist.title">Get Early Access to <span class="gradient-text">SantaNote</span></h3>
+          <p data-i18n="marketing.waitlist.subtitle">Join the waiting list to secure early access, v2.0 updates, and standard deployment support for your organization.</p>
+          
+          <form id="waitlist-form" class="waitlist-form" novalidate>
+            <div class="input-group">
+              <input type="email" id="waitlist-email" class="waitlist-input" placeholder="Enter your work email" aria-label="Work Email Address" data-i18n="marketing.waitlist.placeholder" data-i18n-attr="placeholder">
+              <div id="waitlist-form-msg" class="waitlist-form-msg"></div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="height: 52px; white-space: nowrap;" data-i18n="marketing.waitlist.button">Join Waitlist</button>
+          </form>
+        </div>
+
+        <!-- Success Animation Card Overlay -->
+        <div class="success-overlay">
+          <div class="success-icon-box">
+            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+          </div>
+          <h3 data-i18n="marketing.waitlist.success_title">You are on the list! 🎉</h3>
+          <p data-i18n="marketing.waitlist.success_desc">Thank you for signing up. We've reserved your spot. We will reach out shortly with onboarding instructions and setup documentation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 11v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H10V7h1c.55 0 1-.45 1-1V4.07c3.48.47 6.27 3.2 6.83 6.65l-1.93 1.93.9 3.88z"/>
+              </svg>
+            </div>
+            <span data-i18n="common.product_name">SantaNote</span>
+          </a>
+          <p class="footer-brand-desc" data-i18n="marketing.footer.desc">Unifying Santa's Naughty-or-Nice dossiers with local SQLite Sleigh-Mode sync.</p>
+        </div>
+        <div class="footer-links-wrap">
+          <div class="footer-column">
+            <h5 data-i18n="marketing.footer.product">Product</h5>
+            <ul class="footer-links">
+              <li><a href="#features" class="footer-link" data-i18n="marketing.nav.features">Features</a></li>
+              <li><a href="#demo" class="footer-link" data-i18n="marketing.nav.demo">Live Demo</a></li>
+              <li><a href="#pricing" class="footer-link" data-i18n="marketing.nav.pricing">Pricing</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h5 data-i18n="marketing.footer.resources">Resources</h5>
+            <ul class="footer-links">
+              <li><a href="#tech" class="footer-link" data-i18n="marketing.footer.architecture">Architecture</a></li>
+              <li><a href="https://github.com" class="footer-link" data-i18n="marketing.footer.github">GitHub Core</a></li>
+              <li><a href="#" class="footer-link" data-i18n="marketing.footer.documentation">Documentation</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h5 data-i18n="marketing.footer.company">Company</h5>
+            <ul class="footer-links">
+              <li><a href="#" class="footer-link" data-i18n="marketing.footer.about">About</a></li>
+              <li><a href="#" class="footer-link" data-i18n="marketing.footer.blog">Blog</a></li>
+              <li><a href="#" class="footer-link" data-i18n="marketing.footer.careers">Careers</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="marketing.footer.rights">&copy; 2026 North Pole Workshop Inc. All rights reserved.</p>
+        <p data-i18n="marketing.footer.built_with">Built with Outfit & Inter. Pure Vanilla CSS & JS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/marketing.js"></script>
+</body>
+</html>

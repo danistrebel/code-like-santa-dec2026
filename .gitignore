@@ -1,0 +1,5 @@
+node_modules
+backend/dev.sqlite
+dist/
+.DS_Store
+*.log

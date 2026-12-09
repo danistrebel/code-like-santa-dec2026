@@ -1,0 +1,198 @@
+{
+  "common": {
+    "product_name": "SantaNote",
+    "launch_app": "Abrir Consola del Trineo"
+  },
+  "marketing": {
+    "nav": {
+      "features": "Funciones del Taller",
+      "tech": "Tecnología del Trineo",
+      "demo": "Demo en Vivo",
+      "pricing": "Planes de Elfos"
+    },
+    "hero": {
+      "badge": "Presentamos SantaNote 2026",
+      "title": "SantaNote: Haciendo la Lista. {unified}",
+      "unified": "Revisándola Dos Veces.",
+      "subtitle": "El centro de mando del Polo Norte que unifica expedientes infantiles en Markdown en tiempo real, búsqueda jerárquica por sector y replicación híbrida SQLite Modo-Trineo/Cloud SQL.",
+      "get_started": "Unirse al Taller",
+      "watch_demo": "Probar la Demo"
+    },
+    "mockup": {
+      "search": "Buscar expedientes... (Ctrl + K)",
+      "synced": "Sincronizados: 2,048,125 expedientes"
+    },
+    "features": {
+      "title": "Diseñado para {speed} en Nochebuena",
+      "speed": "Velocidad de Trineo",
+      "subtitle": "SantaNote reúne expedientes de conducta, sincronización sin conexión y árboles por sector regional en un solo espacio del Polo Norte.",
+      "markdown": {
+        "title": "Markdown en Tiempo Real",
+        "desc": "Registra buenas acciones, especificaciones de chimeneas y listas de deseos con renderizado instantáneo y diagramas Mermaid."
+      },
+      "search": {
+        "title": "Búsqueda Jerárquica por Sector",
+        "desc": "Consulta árboles Sector -> Distrito -> Hogar -> Niño con latencia de milisegundos antes del despegue."
+      },
+      "sync": {
+        "title": "SQLite Modo-Trineo & Cloud SQL",
+        "desc": "Soporte offline-first con SQLite. Los cambios se guardan en vuelo y se sincronizan con Cloud SQL al aterrizar."
+      },
+      "tagging": {
+        "title": "Etiquetas de Veredicto y Galletas",
+        "desc": "Clasifica expedientes con Bueno, Travieso, En Prueba, Carbón y Galletas Verificadas."
+      }
+    },
+    "demo": {
+      "title": "Mira la Lista en {action}",
+      "action": "Acción",
+      "subtitle": "Prueba abajo el espacio de trabajo ultrarrápido del Polo Norte editando un registro de conducta.",
+      "tabs": {
+        "guide": "Guía del Taller",
+        "spec": "Espec. de Sync",
+        "notes": "Notas 2026"
+      },
+      "editor": "Editor de Expediente",
+      "autosave": "AUTOGUARDADO ACTIVO",
+      "render": "Vista Previa del Veredicto",
+      "compiled": "REVISADO DOS VECES (1ms)"
+    },
+    "tech": {
+      "badge": "Stack del Polo Norte",
+      "title": "Backend Robusto, {instant_client}",
+      "instant_client": "Cliente Instantáneo",
+      "subtitle": "SantaNote está diseñado para cero latencia en Nochebuena y replicación global resiliente.",
+      "desc": "Nuestro stack combina SQLite integrado en la cabina del trineo, Vite para renderizado instantáneo y PostgreSQL en Cloud SQL como fuente de verdad.",
+      "sqlite": {
+        "title": "Caché SQLite del Trineo",
+        "desc": "Base de datos relacional integrada que mantiene disponibles los veredictos incluso sobre el Ártico."
+      },
+      "cloudsql": {
+        "title": "Libro Mayor Cloud SQL",
+        "desc": "Instancia central PostgreSQL que sincroniza los informes de los Elfos en todos los hemisferios."
+      },
+      "vite": {
+        "title": "Consola Vite & ESM",
+        "desc": "Herramientas modernas con recarga instantánea para los ingenieros del taller."
+      }
+    },
+    "pricing": {
+      "title": "{pricing} Transparentes",
+      "pricing": "Planes de Elfos",
+      "subtitle": "Equipa a cada división del taller, desde Aprendices hasta el Mando del Trineo.",
+      "tiers": {
+        "standard": "Elfo Explorador",
+        "professional": "Elfo Jefe",
+        "enterprise": "Mando de Santa"
+      },
+      "period": "/ elfo / temporada",
+      "standard_desc": "Perfecto para Elfos de temporada registrando buenas acciones.",
+      "professional_desc": "Pensado para líderes de sector coordinando producción y revisiones.",
+      "enterprise_desc": "Cumplimiento total del Polo Norte, SSO, clústeres Cloud SQL y auditoría doble.",
+      "features": {
+        "docs_100": "Hasta 100 expedientes familiares",
+        "sqlite_local": "Espacio SQLite Modo-Trineo",
+        "standard_search": "Búsqueda Estándar por Sector",
+        "cloud_sync": "Sincronización Cloud Automática",
+        "tag_audits": "Auditorías de Etiquetas",
+        "unlimited_docs": "Expedientes infantiles ilimitados",
+        "sync_both": "Sync SQLite & Cloud SQL",
+        "sub_ms_search": "Búsqueda FTS sub-milisegundo",
+        "offline_queue": "Cola sin conexión en vuelo",
+        "shared_tagging": "Etiquetado Compartido",
+        "everything_pro": "Todo lo de Elfo Jefe",
+        "dedicated_cluster": "Clúster Cloud SQL Dedicado",
+        "sso": "SSO del Polo Norte (SAML / OIDC)",
+        "compliance": "Registros de Revisión Doble",
+        "support": "Soporte Prioritario 24/7 el 24 Dic"
+      },
+      "waitlist": "Unirse a la Lista",
+      "get_pro": "Elegir Elfo Jefe",
+      "contact_sales": "Avisar a Bernard",
+      "popular": "Más Popular"
+    },
+    "waitlist": {
+      "title": "Acceso Anticipado a {product}",
+      "subtitle": "Únete al equipo de ingeniería del Polo Norte para novedades de SantaNote 2026.",
+      "placeholder": "Ingresa tu correo @northpole.org",
+      "button": "Unirse",
+      "success_title": "¡Estás en la Lista de los Buenos! 🎄",
+      "success_desc": "¡Gracias por alistarte! El Elfo Jefe Bernard reservó tu insignia del taller.",
+      "error_email": "Por favor ingresa un correo electrónico válido.",
+      "presets": {
+        "guide": "# Bienvenido a SantaNote 🎄\n\nEl registro Buenos-o-Traviesos offline-first del Taller de Santa.\n\n- [x] Verificar chimeneas en EMEA\n- [ ] Revisar las galletas del indulto de Barnaby",
+        "spec": "# Especificación de Sync del Trineo\n\n`[Cabina del Trineo (SQLite)] <---> [Cloud SQL (PostgreSQL)]`",
+        "notes": "# Notas de Lanzamiento SantaNote 2026\n\n*Consejo: ¡prueba buscar `HOHOHO` en la consola principal!*"
+      }
+    },
+    "footer": {
+      "desc": "Unificando los expedientes de Santa con sincronización local SQLite Modo-Trineo.",
+      "product": "Taller",
+      "resources": "Pergaminos",
+      "company": "Polo Norte",
+      "architecture": "Arquitectura del Trineo",
+      "github": "Repo del Taller",
+      "documentation": "Manual de Elfos",
+      "about": "Sobre TI de Santa",
+      "blog": "Telemetría de Renos",
+      "careers": "Elfos de Temporada",
+      "rights": "&copy; 2026 North Pole Workshop Inc. Todos los derechos reservados.",
+      "built_with": "Hecho con Outfit & Inter. Impulsado por Renos & Vanilla JS."
+    }
+  },
+  "app": {
+    "title": "SantaNote - Haciendo la Lista. Revisándola Dos Veces.",
+    "sidebar": {
+      "new_doc": "Nuevo Expediente",
+      "search": "Buscar en el Sistema",
+      "documents": "REGISTRO BUENOS O TRAVIESOS",
+      "no_docs": "Aún no hay expedientes"
+    },
+    "header": {
+      "add_sub_doc": "Añadir Sub-expediente",
+      "edit_mode": "Modo Edición",
+      "delete": "Eliminar",
+      "edit_mode_active": "Salir de Edición"
+    },
+    "empty": {
+      "title": "Bienvenido a SantaNote",
+      "subtitle": "Haciendo la lista y revisándola dos veces. Selecciona un expediente de la barra lateral o crea uno nuevo.",
+      "button": "Crear Primer Expediente"
+    },
+    "reader": {
+      "updated": "Actualizado",
+      "author": "Por {author}"
+    },
+    "editor": {
+      "title": "Editar Expediente",
+      "new_title": "Nuevo Expediente",
+      "doc_title": "Título del Expediente",
+      "title_placeholder": "ej., Timmy Jenkins (8 años) — Lista de Buenos",
+      "parent_doc": "Sector / Hogar Principal",
+      "parent_none": "Ninguno (Sector Principal)",
+      "tags": "Etiquetas de Veredicto",
+      "tag_placeholder": "Nueva etiqueta...",
+      "add_tag": "Añadir Etiqueta",
+      "content_label": "Registro de Conducta (Markdown)",
+      "markdown_hint": "Soporta títulos (#), listas (- [ ]), diagramas Mermaid y tablas",
+      "import_file": "Importar Archivo",
+      "content_placeholder": "Escribe observaciones o notas de chimenea en Markdown...",
+      "cancel": "Cancelar",
+      "save": "Guardar Expediente",
+      "autosave_saving": "Revisando dos veces...",
+      "autosave_saved": "Guardado en el Registro",
+      "autosave_error": "Error al autoguardar"
+    },
+    "search": {
+      "title": "Buscar en el Registro del Polo Norte",
+      "placeholder": "Buscar nombres, acciones o 'HOHOHO'...",
+      "type_to_search": "Escribe para buscar expedientes infantiles y manuales...",
+      "no_results": "No se encontraron expedientes para \"{query}\"",
+      "found_results": "Se encontraron {count} expedientes"
+    },
+    "common": {
+      "doc_not_found": "Expediente no encontrado.",
+      "no_docs_yet": "Aún no hay expedientes"
+    }
+  }
+}

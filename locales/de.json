@@ -1,0 +1,198 @@
+{
+  "common": {
+    "product_name": "SantaNote",
+    "launch_app": "Schlitten-Konsole öffnen"
+  },
+  "marketing": {
+    "nav": {
+      "features": "Werkstatt-Funktionen",
+      "tech": "Schlitten-Technik",
+      "demo": "Live-Liste",
+      "pricing": "Elfen-Tarife"
+    },
+    "hero": {
+      "badge": "Neu: SantaNote 2026",
+      "title": "SantaNote: Eine Liste schreiben. {unified}",
+      "unified": "Doppelt prüfen.",
+      "subtitle": "Die Nordpol-Kommandozentrale für Echtzeit-Markdown-Akten, hierarchische Sektorsuche und hybride SQLite/Cloud-SQL-Replikation.",
+      "get_started": "Werkstatt beitreten",
+      "watch_demo": "Demo ansehen"
+    },
+    "mockup": {
+      "search": "Kinderakten durchsuchen... (Strg + K)",
+      "synced": "Synchronisiert: 2.048.125 Akten"
+    },
+    "features": {
+      "title": "Entwickelt für {speed} an Heiligabend",
+      "speed": "Schlitten-Tempo",
+      "subtitle": "SantaNote vereint Verhaltensberichte, Offline-Sync und Sektorbäume in einem modernen Arbeitsbereich.",
+      "markdown": {
+        "title": "Echtzeit-Markdown",
+        "desc": "Erfassen Sie gute Taten, Kaminmaße und Wunschzettel in Markdown mit sofortiger Vorschau und Mermaid-Diagrammen."
+      },
+      "search": {
+        "title": "Hierarchische Sektorsuche",
+        "desc": "Durchsuchen Sie Sektor -> Bezirk -> Haushalt -> Kind in Millisekunden vor dem Abflug."
+      },
+      "sync": {
+        "title": "Schlitten-SQLite & Cloud SQL",
+        "desc": "Offline-first mit SQLite. Änderungen werden im Flug lokal gespeichert und nach der Landung mit Cloud SQL synchronisiert."
+      },
+      "tagging": {
+        "title": "Urteil- & Keks-Tags",
+        "desc": "Klassifizieren Sie Akten mit Brav, Frech, Auf Bewährung und Kekse bestätigt."
+      }
+    },
+    "demo": {
+      "title": "Die Liste in {action}",
+      "action": "Aktion",
+      "subtitle": "Testen Sie den Nordpol-Editor direkt unten.",
+      "tabs": {
+        "guide": "Werkstatt-Guide",
+        "spec": "Sync-Spezifikation",
+        "notes": "2026 Hinweise"
+      },
+      "editor": "Akten-Editor",
+      "autosave": "AUTO-SPEICHERN AN",
+      "render": "Live-Vorschau",
+      "compiled": "DOPPELT GEPRÜFT (1ms)"
+    },
+    "tech": {
+      "badge": "Nordpol-Stack",
+      "title": "Stabiles Backend, {instant_client}",
+      "instant_client": "Sofortiger Client",
+      "subtitle": "SantaNote ist auf minimale Latenz am Heiligabend ausgelegt.",
+      "desc": "Lokales SQLite im Schlitten-Cockpit, Vite für das Frontend und PostgreSQL auf Cloud SQL als zentrale Wahrheit.",
+      "sqlite": {
+        "title": "SQLite Schlitten-Cache",
+        "desc": "Eingebettete Datenbank für Sub-Millisekunden-Abfragen über der Arktis."
+      },
+      "cloudsql": {
+        "title": "Cloud SQL Hauptbuch",
+        "desc": "Zentrale PostgreSQL-Instanz für alle Elfen-Berichte weltweit."
+      },
+      "vite": {
+        "title": "Vite & ESM Konsole",
+        "desc": "Schnelle Frontend-Builds für Nordpol-Ingenieure."
+      }
+    },
+    "pricing": {
+      "title": "Transparente {pricing}",
+      "pricing": "Elfen-Tarife",
+      "subtitle": "Die passende Ausstattung für jede Werkstatt-Abteilung.",
+      "tiers": {
+        "standard": "Feld-Elf",
+        "professional": "Ober-Elf",
+        "enterprise": "Santa-Kommando"
+      },
+      "period": "/ Elf / Saison",
+      "standard_desc": "Ideal für Saison-Elfen im Außendienst.",
+      "professional_desc": "Für Sektorleiter mit Bewährungsprüfungen.",
+      "enterprise_desc": "Volle Nordpol-Compliance, SSO und Doppelt-Geprüft-Protokolle.",
+      "features": {
+        "docs_100": "Bis zu 100 Haushaltsakten",
+        "sqlite_local": "SQLite Schlitten-Modus",
+        "standard_search": "Standard-Sektorsuche",
+        "cloud_sync": "Automatischer Cloud-Sync",
+        "tag_audits": "Urteil-Tag-Audits",
+        "unlimited_docs": "Unbegrenzte Kinderakten",
+        "sync_both": "SQLite & Cloud SQL Sync",
+        "sub_ms_search": "Sub-Millisekunden FTS-Suche",
+        "offline_queue": "Offline-Warteschlange im Flug",
+        "shared_tagging": "Geteilte Urteil-Tags",
+        "everything_pro": "Alles aus Ober-Elf",
+        "dedicated_cluster": "Dedizierter Cloud SQL Cluster",
+        "sso": "Nordpol SSO (SAML / OIDC)",
+        "compliance": "Doppelt-Geprüft-Audit-Logs",
+        "support": "24/7 Support am 24. Dezember"
+      },
+      "waitlist": "Auf die Liste",
+      "get_pro": "Ober-Elf wählen",
+      "contact_sales": "Bernard anfunken",
+      "popular": "Am beliebtesten"
+    },
+    "waitlist": {
+      "title": "Frühen Zugang zu {product} sichern",
+      "subtitle": "Tragen Sie sich in die Nordpol-Liste für SantaNote 2026 ein.",
+      "placeholder": "Ihre @northpole.org E-Mail",
+      "button": "Eintragen",
+      "success_title": "Sie stehen auf der Braven Liste! 🎄",
+      "success_desc": "Ober-Elf Bernard hat Ihren Werkstatt-Zugang reserviert.",
+      "error_email": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "presets": {
+        "guide": "# Willkommen bei SantaNote 🎄\n\nDas Offline-first Brav-oder-Frech-Register des Nordpols.\n\n- [x] Kamine in Europa prüfen\n- [ ] Barnabys Keks-Begnadigung bestätigen",
+        "spec": "# Schlitten-Sync Spezifikation\n\n`[Schlitten (SQLite)] <---> [Cloud SQL (PostgreSQL)]`",
+        "notes": "# SantaNote 2026 Hinweise\n\n*Tipp: Suchen Sie in der Konsole nach `HOHOHO`!*"
+      }
+    },
+    "footer": {
+      "desc": "Das Nordpol-Register mit lokalem SQLite Schlitten-Sync.",
+      "product": "Werkstatt",
+      "resources": "Schriftrollen",
+      "company": "Nordpol",
+      "architecture": "Architektur",
+      "github": "Werkstatt-Repo",
+      "documentation": "Elfen-Handbuch",
+      "about": "Über Santas IT",
+      "blog": "Rentier-Telemetrie",
+      "careers": "Saison-Elfen",
+      "rights": "&copy; 2026 North Pole Workshop Inc. Alle Rechte vorbehalten.",
+      "built_with": "Erstellt mit Outfit & Inter. Angetrieben von Rentieren & Vanilla JS."
+    }
+  },
+  "app": {
+    "title": "SantaNote - Eine Liste schreiben. Doppelt prüfen.",
+    "sidebar": {
+      "new_doc": "Neue Akte",
+      "search": "System durchsuchen",
+      "documents": "BRAV-ODER-FRECH REGISTER",
+      "no_docs": "Noch keine Akten"
+    },
+    "header": {
+      "add_sub_doc": "Unterakte hinzufügen",
+      "edit_mode": "Bearbeiten",
+      "delete": "Löschen",
+      "edit_mode_active": "Bearbeitung beenden"
+    },
+    "empty": {
+      "title": "Willkommen bei SantaNote",
+      "subtitle": "Eine Liste schreiben, doppelt prüfen. Wählen Sie eine Akte aus der Seitenleiste oder erstellen Sie einen neuen Eintrag.",
+      "button": "Erste Akte erstellen"
+    },
+    "reader": {
+      "updated": "Aktualisiert",
+      "author": "Von {author}"
+    },
+    "editor": {
+      "title": "Akte bearbeiten",
+      "new_title": "Neue Akte",
+      "doc_title": "Aktentitel",
+      "title_placeholder": "Aktentitel eingeben...",
+      "parent_doc": "Übergeordneter Sektor / Haushalt",
+      "parent_none": "Keiner (Oberste Ebene)",
+      "tags": "Urteil-Tags",
+      "tag_placeholder": "Neuer Tag...",
+      "add_tag": "Tag hinzufügen",
+      "content_label": "Verhaltensprotokoll (Markdown)",
+      "markdown_hint": "Unterstützt Überschriften (#), Checklisten (- [ ]) & Mermaid",
+      "import_file": "Datei importieren",
+      "content_placeholder": "Beobachtungen in Markdown erfassen...",
+      "cancel": "Abbrechen",
+      "save": "Akte speichern",
+      "autosave_saving": "Prüfe doppelt...",
+      "autosave_saved": "Im Register gespeichert",
+      "autosave_error": "Fehler beim Speichern"
+    },
+    "search": {
+      "title": "Nordpol-Register durchsuchen",
+      "placeholder": "Namen, Taten oder 'HOHOHO' suchen...",
+      "type_to_search": "Tippen, um Kinderakten und SOPs zu suchen...",
+      "no_results": "Keine Akten gefunden",
+      "found_results": "{count} Akten gefunden"
+    },
+    "common": {
+      "doc_not_found": "Akte nicht gefunden.",
+      "no_docs_yet": "Noch keine Akten"
+    }
+  }
+}

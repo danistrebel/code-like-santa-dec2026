@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="app.title">SantaNote - Making a List. Checking It Twice.</title>
+  <link rel="stylesheet" href="/src/app.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+</head>
+<body class="dashboard-body">
+  <div class="app-container">
+    
+    <!-- Sidebar navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2v20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07M2 12h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          <span data-i18n="common.product_name">SANTANOTE</span>
+        </div>
+        <button id="mobile-close-btn" class="mobile-only-btn" aria-label="Close sidebar">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Language Selector -->
+      <div class="sidebar-lang-selector">
+        <select id="lang-selector" class="lang-select-sm" aria-label="Select Language">
+          <option value="en">English</option>
+          <option value="de">Deutsch</option>
+          <option value="it">Italiano</option>
+          <option value="es">Español</option>
+        </select>
+      </div>
+
+      <!-- User profile info -->
+      <div class="user-profile">
+        <div class="profile-avatar">SC</div>
+        <div class="profile-info">
+          <div class="profile-name">Santa Claus</div>
+          <div class="profile-role" data-i18n="app.sidebar.user_role">Chief Toy Officer</div>
+        </div>
+      </div>
+
+      <!-- Action buttons -->
+      <div class="sidebar-actions">
+        <button id="new-doc-btn" class="btn btn-primary">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+          <span data-i18n="app.sidebar.new_doc">New Document</span>
+        </button>
+        <button id="search-trigger-btn" class="btn btn-secondary">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+          <span data-i18n="app.sidebar.search">Search System</span>
+        </button>
+      </div>
+
+      <!-- Document tree -->
+      <nav class="tree-nav">
+        <div class="tree-header" data-i18n="app.sidebar.documents">DOCUMENTS</div>
+        <div id="tree-root" class="tree-container">
+          <!-- Nested document items will be rendered here dynamically -->
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Main Content Panel -->
+    <main class="main-panel">
+      <!-- Top header / actions bar -->
+      <header class="main-header">
+        <div class="header-left">
+          <button id="mobile-menu-btn" class="mobile-only-btn" aria-label="Open sidebar">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+          <div id="breadcrumbs" class="breadcrumbs">
+            <!-- Breadcrumbs generated dynamically -->
+          </div>
+        </div>
+
+        <div class="header-right" id="action-controls" style="display: none;">
+          <!-- Controls that show when a document is active -->
+          <button id="create-sub-doc-btn" class="btn btn-icon-text btn-outline" title="Create a child document under this page">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M12 5v14M5 12h14"/>
+            </svg>
+            <span data-i18n="app.header.add_sub_doc">Add Sub-document</span>
+          </button>
+          <button id="toggle-edit-btn" class="btn btn-icon-text btn-outline">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" class="edit-icon">
+              <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7M18.5 2.5a2.121 2.121 0 113 3L12 15l-4 1 1-4 9.5-9.5z"/>
+            </svg>
+            <span id="edit-btn-text" data-i18n="app.header.edit_mode">Edit Mode</span>
+          </button>
+          <button id="delete-doc-btn" class="btn btn-icon-text btn-danger">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+            </svg>
+            <span data-i18n="app.header.delete">Delete</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Panel views -->
+      <div class="content-viewport">
+        <!-- Default Empty State -->
+        <div id="empty-state" class="viewport-card empty-state">
+          <div class="empty-state-icon">
+            <svg width="64" height="64" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/>
+            </svg>
+          </div>
+          <h2 data-i18n="app.empty.title">Welcome to SantaNote</h2>
+          <p data-i18n="app.empty.subtitle">Making a List. Checking It Twice. Select a child dossier or workshop SOP from the sidebar, or create a new entry.</p>
+          <button id="empty-new-doc-btn" class="btn btn-primary" data-i18n="app.empty.button">Create First Dossier</button>
+        </div>
+
+        <!-- Reader View -->
+        <article id="reader-view" class="viewport-card reader-view" style="display: none;">
+          <header class="article-header">
+            <h1 id="reader-title">Document Title</h1>
+            
+            <div class="article-meta">
+              <span class="meta-item author">
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                </svg>
+                <span id="reader-author">Santa Claus</span>
+              </span>
+              <span class="meta-item updated">
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                <span data-i18n="app.reader.updated">Updated</span> <span id="reader-updated">Just now</span>
+              </span>
+            </div>
+            
+            <div id="reader-tags" class="tag-pills">
+              <!-- Rendered tag pills go here -->
+            </div>
+          </header>
+
+          <section id="reader-content" class="markdown-body">
+            <!-- Dynamic HTML rendered here -->
+          </section>
+        </article>
+
+        <!-- Editor View -->
+        <div id="editor-view" class="viewport-card editor-view" style="display: none;">
+          <h2 class="editor-view-header"><span id="editor-view-title" data-i18n="app.editor.title">Edit Document</span><span id="autosave-status"></span></h2>
+          
+          <form id="doc-editor-form" class="editor-form">
+            <div class="form-group">
+              <label for="editor-title" data-i18n="app.editor.doc_title">Document Title</label>
+              <input type="text" id="editor-title" required placeholder="Enter document title..." data-i18n="app.editor.title_placeholder" data-i18n-attr="placeholder">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="editor-parent" data-i18n="app.editor.parent_doc">Parent Document</label>
+                <div class="select-wrapper">
+                  <select id="editor-parent">
+                    <option value="" data-i18n="app.editor.parent_none">None (Top Level)</option>
+                    <!-- Options loaded dynamically -->
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label data-i18n="app.editor.tags">Tags</label>
+                <div class="tag-selector-container">
+                  <div class="tag-checkboxes" id="editor-tag-checkboxes">
+                    <!-- Loaded dynamically -->
+                  </div>
+                  <div class="create-tag-inline">
+                    <input type="text" id="inline-tag-input" placeholder="New tag name..." data-i18n="app.editor.tag_placeholder" data-i18n-attr="placeholder">
+                    <button type="button" id="inline-create-tag-btn" class="btn btn-secondary btn-sm" data-i18n="app.editor.add_tag">Add Tag</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group flex-grow">
+              <div class="editor-textarea-header">
+                <label for="editor-markdown" data-i18n="app.editor.content_label">Content (Markdown)</label>
+                <div class="editor-header-actions">
+                  <span class="markdown-hint" data-i18n="app.editor.markdown_hint">Supports headings (#), lists (-), checkboxes (- [ ]), code, links, blockquotes, & tables</span>
+                  <button type="button" id="import-file-btn" class="btn btn-secondary btn-sm btn-icon-text">
+                    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/>
+                    </svg>
+                    <span data-i18n="app.editor.import_file">Import File</span>
+                  </button>
+                  <input type="file" id="file-import-input" accept=".md,.txt,.markdown" style="display: none;">
+                </div>
+              </div>
+              <textarea id="editor-markdown" placeholder="Write your document content using Markdown..." data-i18n="app.editor.content_placeholder" data-i18n-attr="placeholder"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" id="editor-cancel-btn" class="btn btn-secondary" data-i18n="app.editor.cancel">Cancel</button>
+              <button type="submit" id="editor-save-btn" class="btn btn-primary" data-i18n="app.editor.save">Save Document</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Search Modal Dialog -->
+  <dialog id="search-dialog" class="search-dialog" closedby="any" aria-labelledby="search-dialog-title">
+    <div class="dialog-content">
+      <div class="dialog-header">
+        <h3 id="search-dialog-title" data-i18n="app.search.title">Search System</h3>
+        <button id="search-close-btn" class="btn-close" aria-label="Close search">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div class="dialog-body">
+        <div class="search-input-wrapper">
+          <svg class="search-input-icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+          <input type="text" id="search-input" placeholder="Search document titles and content..." autofocus data-i18n="app.search.placeholder" data-i18n-attr="placeholder">
+        </div>
+        <div class="search-results-meta" id="search-results-meta" data-i18n="app.search.hint">Type to search for documents...</div>
+        <div class="search-results-list" id="search-results-list">
+          <!-- Dynamic search results render here -->
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>
