@@ -2,6 +2,8 @@
 
 ![SantaNote — Making a List. Checking It Twice.](./assets/santanote_hero.png)
 
+🎵 **[Listen to Holiday Joy (`holidayjoy.wav`)](./assets/holidayjoy.wav)** — Lyria 3 holiday soundtrack
+
 ## System Overview
 
 *"Making a List. Checking It Twice."* — A full-stack holiday knowledge & Naughty-or-Nice dossier manager built for Santa's Workshop.
@@ -23,7 +25,7 @@
 - [backend](./backend/README.md): Express.js REST API (`/api/documents`, `/api/tags`), Knex.js database pool & seeding (`db.js`), production static serving from `../dist`, and schema migrations ([backend/migrations](./backend/migrations/README.md)).
 - [src](./src/README.md): Vanilla JS frontend modules (`app.js` dossier workspace, `marketing.js` landing page, `render.js` Markdown/Mermaid renderer, and `i18n.js` client-side localization).
 - `locales/`: Static JSON translation bundles (`en.json`, `de.json`, `es.json`, `it.json`) fetched at runtime by `src/i18n.js`.
-- `assets/`: Static image assets (including `santanote_hero.png`).
+- `assets/`: Static media assets (`santanote_hero.png`, [holidayjoy.wav](./assets/holidayjoy.wav)).
 
 ## Global Invariants
 
