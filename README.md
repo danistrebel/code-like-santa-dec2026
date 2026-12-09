@@ -2,7 +2,7 @@
 
 ![SantaNote — Making a List. Checking It Twice.](./assets/santanote_hero.png)
 
-🎵 **[Listen to Holiday Joy (`holidayjoy.wav`)](./assets/holidayjoy.wav)** — Lyria 3 holiday soundtrack
+🎵 **[Play Holiday Joy (`holidayjoy.wav`)](https://cdn.jsdelivr.net/gh/danistrebel/code-like-santa-dec2026@main/assets/holidayjoy.wav)** — Lyria 3 holiday soundtrack
 
 ## System Overview
 
